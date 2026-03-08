@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Strategic Product Positioning</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-light">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="fa-solid fa-chart-pie text-primary me-2"></i>Product Strategy</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link" href="story.html">Story</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">About</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Content -->
+    <div class="container py-5 min-vh-100">
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <div class="card shadow-sm border-0 rounded-4">
+                    <div class="card-body p-5">
+                        <h2 class="fw-bold mb-4 text-primary"><i class="fa-solid fa-circle-info me-2"></i> About the Project</h2>
+                        
+                        <p class="lead text-muted mb-4">
+                            The Strategic Product Positioning Analysis system is an advanced data visualization and strategic recommendation platform designed for modern retail environments.
+                        </p>
+                        
+                        <h4 class="fw-bold mt-5 mb-3">Project Architecture</h4>
+                        <p>
+                            Originally built with Python (Flask/Streamlit), this project has been fully decoupled into a high-performance <strong>Static Website</strong> to allow seamless zero-configuration deployments on <strong>GitHub Pages</strong>.
+                        </p>
+                        
+                        <h4 class="fw-bold mt-5 mb-3">Methodology</h4>
+                        <ul>
+                            <li><strong>Data Processing:</strong> Handled entirely out-of-band utilizing Python `pandas` to clean variables, impute missing values, and calculate precise engineered feature vectors (e.g., Target Demographic Indexes, Competitor Price Differentials, and Promotion Tracking).</li>
+                            <li><strong>Visualization:</strong> We leverage Tableau Public as our remote rendering engine securely embedded via responsive HTML5 `iframes`. This allows extreme data density while maintaining a purely static client.</li>
+                            <li><strong>Actionable Intelligence:</strong> The Data Story page aggregates all visual conclusions into specific business recommendations addressing aisle layout, demographic targeting, and promotional elasticity.</li>
+                        </ul>
+
+                        <div class="alert alert-primary mt-5">
+                            <strong>Note:</strong> To view the interactive modules, replace the placeholder iframe URLs in `dashboard.html` and `story.html` with your corresponding <strong>Tableau Public</strong> links.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Strategic Product Positioning Analysis.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

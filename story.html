@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story - Strategic Product Positioning</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.plot.ly/plotly-latest.min.js"></script>
+</head>
+<body class="bg-dark text-white">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top border-bottom border-secondary">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="fa-solid fa-chart-pie text-primary me-2"></i>Product Strategy</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="dashboard.html">Dashboard</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="story.html">Story</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Story Content -->
+    <div class="container-fluid py-4 min-vh-100">
+        <div class="d-flex justify-content-between align-items-center pt-3 pb-2 mb-4 border-bottom border-secondary px-4">
+            <h1 class="h3 fw-bold"><i class="fa-solid fa-book-open text-primary me-2"></i> Executive Data Story</h1>
+            <a href="dashboard.html" class="btn btn-sm btn-outline-light"><i class="fa-solid fa-arrow-left me-1"></i> Back to Dashboard</a>
+        </div>
+
+        <div class="px-4">
+            <div class="card bg-secondary bg-opacity-10 border border-secondary rounded-4 overflow-hidden shadow-lg h-100">
+                <div class="card-header bg-black bg-opacity-50 border-bottom border-secondary p-0">
+                    <ul class="nav nav-tabs nav-fill border-0" id="storyTabs" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active rounded-0 fw-bold border-0 text-white bg-transparent" id="scene1-tab" data-bs-toggle="tab" data-bs-target="#scene1" type="button" role="tab" aria-selected="true">
+                                1. Sales Overview
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link rounded-0 fw-bold border-0 text-white-50 bg-transparent" id="scene2-tab" data-bs-toggle="tab" data-bs-target="#scene2" type="button" role="tab" aria-selected="false">
+                                2. Placement Impact
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link rounded-0 fw-bold border-0 text-white-50 bg-transparent" id="scene3-tab" data-bs-toggle="tab" data-bs-target="#scene3" type="button" role="tab" aria-selected="false">
+                                3. Promotion Effectiveness
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link rounded-0 fw-bold border-0 text-white-50 bg-transparent" id="scene4-tab" data-bs-toggle="tab" data-bs-target="#scene4" type="button" role="tab" aria-selected="false">
+                                4. Demographics
+                            </button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link rounded-0 fw-bold border-0 text-white-50 bg-transparent" id="scene5-tab" data-bs-toggle="tab" data-bs-target="#scene5" type="button" role="tab" aria-selected="false">
+                                5. Recommendations
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+                
+                <div class="card-body p-4 tab-content" id="storyTabsContent">
+                    
+                    <!-- Scene 1 -->
+                    <div class="tab-pane fade show active" id="scene1" role="tabpanel">
+                        <div class="row align-items-center">
+                            <div class="col-md-4">
+                                <h3 class="fw-bold text-primary mb-3">Overall Sales Health</h3>
+                                <p class="lead text-white">Understanding our core product categories and top movers provides the baseline for strategic optimization.</p>
+                                <div class="alert alert-dark border-secondary mt-4">
+                                    <i class="fa-solid fa-lightbulb text-warning me-2"></i> <strong>Takeaway:</strong> Focus inventory expansion on the categories claiming the largest slice of the pie.
+                                </div>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="bg-white rounded p-1">
+                                    <div id="story-chart-category" style="height: 500px;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scene 2 -->
+                    <div class="tab-pane fade" id="scene2" role="tabpanel">
+                        <div class="row align-items-center">
+                            <div class="col-md-4">
+                                <h3 class="fw-bold text-success mb-3">The Power of Placement</h3>
+                                <p class="lead text-white">Where a product sits in the store radically influences its velocity.</p>
+                                <div class="alert alert-dark border-secondary mt-4">
+                                    <i class="fa-solid fa-layer-group text-success me-2"></i> <strong>Takeaway:</strong> End-caps drive substantially higher volume than standard aisles.
+                                </div>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="bg-white rounded p-1">
+                                    <div id="story-chart-position" style="height: 500px;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scene 3 -->
+                    <div class="tab-pane fade" id="scene3" role="tabpanel">
+                        <div class="row align-items-center">
+                            <div class="col-md-4">
+                                <h3 class="fw-bold text-info mb-3">Promotion Effectiveness</h3>
+                                <p class="lead text-white">Do active promotions actually yield higher volume, and at what cost?</p>
+                                <div class="alert alert-dark border-secondary mt-4">
+                                    <i class="fa-solid fa-bullhorn text-info me-2"></i> <strong>Takeaway:</strong> Promoted items show clear lift. The key is applying promos selectively to high-margin goods.
+                                </div>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="bg-white rounded p-1">
+                                    <div id="story-chart-promo" style="height: 500px;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scene 4 -->
+                    <div class="tab-pane fade" id="scene4" role="tabpanel">
+                        <div class="row align-items-center">
+                            <div class="col-md-4">
+                                <h3 class="fw-bold text-warning mb-3">Who is Buying?</h3>
+                                <p class="lead text-white">Demographic analysis reveals which segments are responsible for the highest sales volume.</p>
+                                <div class="alert alert-dark border-secondary mt-4">
+                                    <i class="fa-solid fa-users text-warning me-2"></i> <strong>Takeaway:</strong> Tailor store front aesthetics to the dominant purchasing demographic identified here.
+                                </div>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="bg-white rounded p-1">
+                                    <div id="story-chart-demo" style="height: 500px;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Scene 5 -->
+                    <div class="tab-pane fade" id="scene5" role="tabpanel">
+                        <div class="row align-items-center">
+                            <div class="col-md-4">
+                                <h3 class="fw-bold text-danger mb-3">Strategic Conclusion</h3>
+                                <p class="lead text-white">Pricing elasticity is the final lever. Comparing our prices to competitors gives us maneuvering room.</p>
+                                <div class="alert alert-dark border-secondary mt-4">
+                                    <i class="fa-solid fa-scale-balanced text-danger me-2"></i> <strong>Action:</strong> Review the insights page for definitive action items combining placement, price, and promotions.
+                                </div>
+                            </div>
+                            <div class="col-md-8">
+                                <div class="bg-white rounded p-1">
+                                    <div id="story-chart-price" style="height: 500px;"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white-50 text-center py-4 mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Strategic Product Positioning Analysis. Powered by Plotly.js on GitHub Pages.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/charts.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            if(typeof chartData !== 'undefined') {
+                // Initial render for active tab
+                Plotly.newPlot('story-chart-category', chartData.sales_by_category.data, chartData.sales_by_category.layout, {responsive: true});
+                
+                // Re-render charts when their specific tab is shown
+                const tabEl2 = document.querySelector('#scene2-tab')
+                tabEl2.addEventListener('shown.bs.tab', event => {
+                    Plotly.newPlot('story-chart-position', chartData.sales_by_position.data, chartData.sales_by_position.layout, {responsive: true});
+                })
+
+                const tabEl3 = document.querySelector('#scene3-tab')
+                tabEl3.addEventListener('shown.bs.tab', event => {
+                    Plotly.newPlot('story-chart-promo', chartData.promotion_impact.data, chartData.promotion_impact.layout, {responsive: true});
+                })
+
+                const tabEl4 = document.querySelector('#scene4-tab')
+                tabEl4.addEventListener('shown.bs.tab', event => {
+                    Plotly.newPlot('story-chart-demo', chartData.demographics.data, chartData.demographics.layout, {responsive: true});
+                })
+
+                const tabEl5 = document.querySelector('#scene5-tab')
+                tabEl5.addEventListener('shown.bs.tab', event => {
+                     Plotly.newPlot('story-chart-price', chartData.price_vs_competitor.data, chartData.price_vs_competitor.layout, {responsive: true});
+                })
+            } else {
+                console.error("chartData is not defined. Ensure js/charts.js is generating correctly via Python!");
+            }
+        });
+    </script>
+</body>
+</html>
